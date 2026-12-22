@@ -48,14 +48,14 @@ college-fest-page/
 
 ## Push to GitHub
 
-Create an empty public repository named `college-fest-page` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `<your-username>`:
+Create an empty public repository named `college-fest-page` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `thatcodingcinephile`:
 
 ```bash
 git init
 git add .
 git commit -m "Add Practical 2: college fest information page"
 git branch -M main
-git remote add origin https://github.com/<your-username>/college-fest-page.git
+git remote add origin https://github.com/thatcodingcinephile/web-development-projects/unit-2-practical.git
 git push -u origin main
 ```
 
