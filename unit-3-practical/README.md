@@ -49,14 +49,14 @@ product-showcase-css/
 
 ## Push to GitHub
 
-Create an empty public repository named `product-showcase-css` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `<your-username>`:
+Create an empty public repository named `product-showcase-css` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `thatcodingcinephile`:
 
 ```bash
 git init
 git add .
 git commit -m "Add Practical 3: product showcase with CSS"
 git branch -M main
-git remote add origin https://github.com/<your-username>/product-showcase-css.git
+git remote add origin https://github.com/thatcodingcinephile/web-development-projects/unit-3-practical.git
 git push -u origin main
 ```
 
