@@ -57,14 +57,14 @@ student-marks-calculator/
 
 ## Push to GitHub
 
-Create an empty public repository named `student-marks-calculator` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `<your-username>`:
+Create an empty public repository named `student-marks-calculator` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `thatcodingcinephile`:
 
 ```bash
 git init
 git add .
 git commit -m "Add Practical 4: student marks calculator"
 git branch -M main
-git remote add origin https://github.com/<your-username>/student-marks-calculator.git
+git remote add origin https://github.com/thatcodingcinephile/web-development-projects/.git
 git push -u origin main
 ```
 
