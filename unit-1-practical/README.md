@@ -44,14 +44,14 @@ No installation or server is needed.
 
 ## Push to GitHub
 
-Create an empty public repository named `personal-profile-webpage` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `<your-username>`:
+Create an empty public repository named `personal-profile-webpage` on GitHub (do not add a README there). Then run these commands inside the project folder, replacing `thatcodingcinephile`:
 
 ```bash
 git init
 git add .
 git commit -m "Add Practical 1: personal profile webpage"
 git branch -M main
-git remote add origin https://github.com/<your-username>/personal-profile-webpage.git
+git remote add origin https://github.com//thatcodingcinephile/web-development-projects/unit-1-practical.git
 git push -u origin main
 ```
 
