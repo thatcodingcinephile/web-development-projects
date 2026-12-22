@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechUtsav 2027, a sample college fest page made for a lab assignment">
+    <meta name="author" content="Rakshit Choubey">
+    <title>TechUtsav 2027 | College Fest</title>
+
+    <!-- Light styling only, to improve readability. -->
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 16px; }
+        header, footer { text-align: center; }
+        nav { text-align: center; padding: 8px; border-top: 1px solid #999; border-bottom: 1px solid #999; }
+        nav a { margin: 0 8px; display: inline-block; }
+        .gallery { display: flex; flex-wrap: wrap; gap: 16px; }
+        figure { margin: 0; flex: 1 1 240px; }
+        figure img { width: 100%; height: auto; }
+        audio { width: 100%; }
+        .table-box { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+        th { background-color: #e6eef5; }
+    </style>
+</head>
+<body>
+
+    <header id="top">
+        <h1>TechUtsav 2027</h1>
+        <p><strong>The Annual Technical and Cultural Fest</strong></p>
+        <p><time datetime="2027-02-12">12</time> and <time datetime="2027-02-13">13 February 2027</time></p>
+        <p><small>Sample event created for a lab assignment. All details are fictional.</small></p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#jingle">Fest Jingle</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#venue">Venue</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About the Fest</h2>
+            <p>
+                TechUtsav is a two-day celebration of technology, creativity and culture.
+                Students compete in coding, show the robots they have built and end the
+                fest with an evening of music and dance.
+            </p>
+        </section>
+
+        <section id="events">
+            <h2>Highlight Events</h2>
+            <article>
+                <h3>Coding Contest</h3>
+                <p>Solve programming problems against the clock, alone or in pairs.</p>
+            </article>
+            <article>
+                <h3>Robotics Show</h3>
+                <p>Teams demonstrate the robots they have designed and built.</p>
+            </article>
+            <article>
+                <h3>Cultural Night</h3>
+                <p>Live music, dance and drama performed by students.</p>
+            </article>
+        </section>
+
+        <section id="gallery">
+            <h2>Image Gallery</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="images/coding-contest.svg" width="600" height="400"
+                         alt="Illustration of a laptop showing a code symbol, for the coding contest">
+                    <figcaption>Coding Contest</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/robotics-show.svg" width="600" height="400"
+                         alt="Illustration of a friendly robot with an antenna, for the robotics show">
+                    <figcaption>Robotics Show</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/cultural-night.svg" width="600" height="400"
+                         alt="Illustration of musical notes under stage lights, for the cultural night">
+                    <figcaption>Cultural Night</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="jingle">
+            <h2>Listen to the Fest Jingle</h2>
+            <audio controls preload="metadata">
+                <source src="media/fest-jingle.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+                <a href="media/fest-jingle.mp3">Download the jingle</a>.
+            </audio>
+        </section>
+
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <div class="table-box">
+                <table>
+                    <caption>TechUtsav 2027 Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Event</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Timing</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Opening Ceremony</td>
+                            <td><time datetime="2027-02-12">12 Feb 2027</time></td>
+                            <td>10:00 AM - 11:00 AM</td>
+                        </tr>
+                        <tr>
+                            <td>Coding Contest</td>
+                            <td><time datetime="2027-02-12">12 Feb 2027</time></td>
+                            <td>11:30 AM - 2:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Robotics Show</td>
+                            <td><time datetime="2027-02-13">13 Feb 2027</time></td>
+                            <td>10:00 AM - 1:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Cultural Night</td>
+                            <td><time datetime="2027-02-13">13 Feb 2027</time></td>
+                            <td>5:00 PM - 8:00 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="venue">
+            <h2>Venue</h2>
+            <p>Main Auditorium and Computer Labs, College Campus.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p><a href="#top">Back to top</a></p>
+        <p><small>Made by Rakshit Choubey for Web Development Laboratory, Practical 2.</small></p>
+    </footer>
+
+</body>
+</html>
